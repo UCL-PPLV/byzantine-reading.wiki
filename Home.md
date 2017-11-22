@@ -23,7 +23,7 @@ Feel free to make your own suggestion and volunteer with a talk!
 * [Zyzzyva: Speculative Byzantine Fault Tolerance](http://www.cs.cornell.edu/lorenzo/papers/kotla07Zyzzyva.pdf)
 * [The Next 700 BFT Protocols](https://infoscience.epfl.ch/record/121590/files/TR-700-2009.pdf)
 * [BASE: Using Abstraction to Improve Fault Tolerance](http://www.cs.unm.edu/~cris/591/castro2003base.pdf)
-* [The Stellar Consensus Protocol:](https://www.stellar.org/papers/stellar-consensus-protocol.pdf)
+* [The Stellar Consensus Protocol](https://www.stellar.org/papers/stellar-consensus-protocol.pdf)
 * [Byzantine quorum systems](https://dahliamalkhi.files.wordpress.com/2015/12/byzquorums-distcomputing1998.pdf)
 * [Beyond One-third Faulty Replicas in Byzantine Fault Tolerant Systems](http://www.scs.stanford.edu/~jinyuan/bft2f.pdf)
 
@@ -32,8 +32,9 @@ Feel free to make your own suggestion and volunteer with a talk!
 * [Chainspace: A Sharded Smart Contracts Platform](http://www0.cs.ucl.ac.uk/staff/M.AlBassam/publications/ChainspaceDL.pdf)
 * [A Secure Sharding Protocol For Open Blockchains](https://www.comp.nus.edu.sg/~loiluu/papers/elastico.pdf)
 
-#### Distributed systems engineering
+#### Distributed systems verification and engineering
 
+* [Verdi: A Framework for Implementing and Formally Verifying Distributed Systems](http://verdi.uwplse.org/verdi.pdf)
 * [Chapar: Certified Causally Consistent Distributed Key-Value Stores](http://people.csail.mit.edu/lesani/companion/popl16/POPL16.pdf)
 * [An Empirical Study on the Correctness of Formally Verified Distributed Systems](https://homes.cs.washington.edu/~pfonseca/papers/eurosys2017-dsbugs.pdf)
 * [A Short Counterexample Property for Safety and Liveness Verification of Fault-Tolerant Distributed Algorithms](https://arxiv.org/pdf/1608.05327.pdf)
