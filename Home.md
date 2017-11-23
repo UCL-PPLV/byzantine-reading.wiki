@@ -6,11 +6,15 @@ This collection of wiki pages and references is dedicated to the **Re**ading gro
 
 ### Winter 2017-2018
 
-| Date | Time | Location | Presenter | Paper |
+| Date | Time | Location | Presenter | Paper(s) |
 |:----:|:----:|:--------:|:---------:|:-----:|
-| 23/11/2017 | 10:00-12:00 | 5.25 MPEB | Ilya Sergey | [Practical Byzantine Fault Tolerance](http://pmg.csail.mit.edu/papers/osdi99.pdf) |
+| 23/11/2017 | 10:00-12:00 | 5.25 MPEB | Ilya Sergey | [Paxos](http://www.cs.cornell.edu/courses/cs7412/2011sp/paxos.pdf) and [Viewstamped Replication](http://pmg.csail.mit.edu/papers/vr-revisited.pdf) |
+| 30/11/2017 | 10:00-12:00 | 5.25 MPEB | Ilya Sergey | [Practical Byzantine Fault Tolerance](http://pmg.csail.mit.edu/papers/osdi99.pdf) |
 | 30/11/2017 | 10:00-12:00 | 5.25 MPEB | TBA | TBA |
-| 30/11/2017 | 10:00-12:00 | 5.25 MPEB | TBA | TBA |
+
+## Slides from the Meetings
+
+* [Paxos, VR and PBFT]()  (Ilya)
 
 ## Papers to Read
 
