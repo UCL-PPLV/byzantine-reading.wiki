@@ -18,7 +18,7 @@ This collection of wiki pages and references is dedicated to the **Re**ading gro
 
 ## Papers to Read
 
-Feel free to make your own suggestion and volunteer with a talk!
+Feel free to contribute with your own suggestions and/or volunteer with a talk!
 
 ### Winter 2017-2018
 
