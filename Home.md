@@ -8,9 +8,9 @@ This collection of wiki pages and references is dedicated to the **Re**ading gro
 
 | Date | Time | Location | Presenter | Paper(s) | Misc | 
 |:----:|:----:|:--------:|:---------:|:-----:|:----:|
-| 23/11/2017 | 10:00-12:00 | 5.25 MPEB | Ilya Sergey | [Paxos](http://www.cs.cornell.edu/courses/cs7412/2011sp/paxos.pdf) and [Viewstamped Replication](http://pmg.csail.mit.edu/papers/vr-revisited.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-11-23-PBFT-Sergey.pdf) |
-| 30/11/2017 | 10:00-12:00 | 5.25 MPEB | Ilya Sergey | [Practical Byzantine Fault Tolerance](http://pmg.csail.mit.edu/papers/osdi99.pdf) | |
-| 30/11/2017 | 10:00-12:00 | 5.25 MPEB | TBA | TBA | |
+| 23/11/2017 | 10:00-11:00 | 5.25 MPEB | Ilya Sergey | [Paxos](http://www.cs.cornell.edu/courses/cs7412/2011sp/paxos.pdf) and [Viewstamped Replication](http://pmg.csail.mit.edu/papers/vr-revisited.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-11-23-PBFT-Sergey.pdf) |
+| 30/11/2017 | 10:00-11:00 | 5.25 MPEB | Ilya Sergey | [Practical Byzantine Fault Tolerance](http://pmg.csail.mit.edu/papers/osdi99.pdf) | |
+| 30/11/2017 | 10:00-11:00 | 5.25 MPEB | TBA | TBA | |
 
 ## Slides from the Meetings
 
