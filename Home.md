@@ -14,7 +14,7 @@ This collection of wiki pages and references is dedicated to the **Re**ading gro
 
 ## Slides from the Meetings
 
-* [Paxos, VR and PBFT](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-11-23-PBFT-Sergey.pdf)  (Ilya)
+* [Paxos, Viewstamped Replication, and PBFT](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-11-23-PBFT-Sergey.pdf)  (Ilya)
 
 ## Papers to Read
 
