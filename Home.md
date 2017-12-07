@@ -10,11 +10,12 @@ This collection of wiki pages and references is dedicated to the **Re**ading gro
 |:----:|:----:|:--------:|:---------:|:-----:|:----:|
 | 23/11/2017 | 10:00-11:00 | 5.25 MPEB | Ilya Sergey | [Paxos](http://www.cs.cornell.edu/courses/cs7412/2011sp/paxos.pdf) and [Viewstamped Replication](http://pmg.csail.mit.edu/papers/vr-revisited.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-11-23-PBFT-Sergey.pdf) |
 | 30/11/2017 | 10:00-11:00 | 5.25 MPEB | Ilya Sergey | [Practical Byzantine Fault Tolerance](http://pmg.csail.mit.edu/papers/osdi99.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-11-23-PBFT-Sergey.pdf) |
-| 7/12/2017 | 10:00-11:00 | 5.25 MPEB | Maria A Schett | [Impossibility of Distributed Consensus with One Faulty Process](https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf) | |
+| 7/12/2017 | 10:00-11:00 | 5.25 MPEB | Maria A Schett | [Impossibility of Distributed Consensus with One Faulty Process](https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-12-07-FLP-Schett.pdf) |
 
 ## Slides from the Meetings
 
 * [Paxos, Viewstamped Replication, and PBFT](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-11-23-PBFT-Sergey.pdf)  (Ilya)
+* [FLP](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-12-07-FLP-Schett.pdf) (Maria)
 
 ## Papers to Read
 
