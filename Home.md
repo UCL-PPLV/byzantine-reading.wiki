@@ -27,6 +27,7 @@ Feel free to contribute with your own suggestions and/or volunteer with a talk!
 #### Byzantine systems
 
 * [Zyzzyva: Speculative Byzantine Fault Tolerance](http://www.cs.cornell.edu/lorenzo/papers/kotla07Zyzzyva.pdf)
+  * [Revisiting Fast Practical Byzantine Fault Tolerance](https://arxiv.org/pdf/1712.01367.pdf)
 * [The Next 700 BFT Protocols](https://infoscience.epfl.ch/record/121590/files/TR-700-2009.pdf)
 * [BASE: Using Abstraction to Improve Fault Tolerance](http://www.cs.unm.edu/~cris/591/castro2003base.pdf)
 * [The Stellar Consensus Protocol](https://www.stellar.org/papers/stellar-consensus-protocol.pdf)
