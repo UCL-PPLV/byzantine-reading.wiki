@@ -4,6 +4,15 @@ This collection of wiki pages and references is dedicated to the **Re**ading gro
 
 ## Meetings and Topics
 
+### Spring 2018
+
+| Date | Time | Location | Presenter | Paper(s) | Misc | 
+|:----:|:----:|:--------:|:---------:|:-----:|:----:|
+
+#### Suggested papers
+
+Please, pick something from the list below or suggest your own.
+
 ### Winter 2017-2018
 
 | Date | Time | Location | Presenter | Paper(s) | Misc | 
@@ -18,7 +27,7 @@ This collection of wiki pages and references is dedicated to the **Re**ading gro
 * [Paxos, Viewstamped Replication, and PBFT](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-11-23-PBFT-Sergey.pdf)  (Ilya)
 * [FLP](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-12-07-FLP-Schett.pdf) (Maria)
 
-## Papers to Read
+## More Papers to Read
 
 Feel free to contribute with your own suggestions and/or volunteer with a talk!
 
@@ -26,16 +35,17 @@ Feel free to contribute with your own suggestions and/or volunteer with a talk!
 
 #### Byzantine systems
 
+* [Byzantine quorum systems](https://dahliamalkhi.files.wordpress.com/2015/12/byzquorums-distcomputing1998.pdf)
 * [Zyzzyva: Speculative Byzantine Fault Tolerance](http://www.cs.cornell.edu/lorenzo/papers/kotla07Zyzzyva.pdf)
   * [Revisiting Fast Practical Byzantine Fault Tolerance](https://arxiv.org/pdf/1712.01367.pdf)
 * [The Next 700 BFT Protocols](https://infoscience.epfl.ch/record/121590/files/TR-700-2009.pdf)
 * [BASE: Using Abstraction to Improve Fault Tolerance](http://www.cs.unm.edu/~cris/591/castro2003base.pdf)
 * [The Stellar Consensus Protocol](https://www.stellar.org/papers/stellar-consensus-protocol.pdf)
-* [Byzantine quorum systems](https://dahliamalkhi.files.wordpress.com/2015/12/byzquorums-distcomputing1998.pdf)
 * [Beyond One-third Faulty Replicas in Byzantine Fault Tolerant Systems](http://www.scs.stanford.edu/~jinyuan/bft2f.pdf)
 
 #### Blockchain and sharding
 
+* [The Bitcoin Backbone Protocol](https://eprint.iacr.org/2014/765.pdf)
 * [Chainspace: A Sharded Smart Contracts Platform](http://www0.cs.ucl.ac.uk/staff/M.AlBassam/publications/ChainspaceDL.pdf)
 * [A Secure Sharding Protocol For Open Blockchains](https://www.comp.nus.edu.sg/~loiluu/papers/elastico.pdf)
 
