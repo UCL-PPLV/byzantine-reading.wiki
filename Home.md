@@ -11,7 +11,7 @@ This collection of wiki pages and references is dedicated to the **Re**ading gro
 
 #### Suggested papers
 
-Please, pick something from the list below or suggest your own.
+Please, pick something from the list below or make your own suggestion.
 
 ### Winter 2017-2018
 
