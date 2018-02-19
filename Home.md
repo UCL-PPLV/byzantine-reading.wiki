@@ -8,7 +8,7 @@ This collection of wiki pages and references is dedicated to the **Re**ading gro
 
 | Date | Time | Location | Presenter | Paper(s) | Misc | 
 |:----:|:----:|:--------:|:---------:|:-----:|:----:|
-| Thursday, 22 February | TBA | 11:30-12:00 | Thomas Sibut-Pinote | I/O Automata |
+| Thursday, 22 February | TBA | 11:30-12:00 | Thomas Sibut-Pinote | [Plasma](http://plasma.io/plasma.pdf) |
 
 #### Suggested papers
 
