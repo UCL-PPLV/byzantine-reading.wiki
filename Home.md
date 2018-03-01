@@ -9,6 +9,7 @@ This collection of wiki pages and references is dedicated to the **Re**ading gro
 | Date | Time | Location | Presenter | Paper(s) | Misc | 
 |:----:|:----:|:--------:|:---------:|:-----:|:----:|
 | Thursday, 22 February | 11:30-13:00 | Gordon Square (23) 203 - Public Cluster | Thomas Sibut-Pinote | [Plasma](http://plasma.io/plasma.pdf) |
+| Thursday, 15 March | TBA | TBA | Maria A Schett | [Stellar, Section 6](https://www.stellar.org/papers/stellar-consensus-protocol.pdf) |
 
 #### Suggested papers
 
@@ -52,7 +53,6 @@ Feel free to contribute with your own suggestions and/or volunteer with a talk!
 
 #### Distributed systems verification and engineering
 
-* [Paxos Consensus, Deconstructed and Abstracted (Extended Version)](https://arxiv.org/abs/1802.05969)
 * [Verdi: A Framework for Implementing and Formally Verifying Distributed Systems](http://verdi.uwplse.org/verdi.pdf)
 * [Chapar: Certified Causally Consistent Distributed Key-Value Stores](http://people.csail.mit.edu/lesani/companion/popl16/POPL16.pdf)
 * [An Empirical Study on the Correctness of Formally Verified Distributed Systems](https://homes.cs.washington.edu/~pfonseca/papers/eurosys2017-dsbugs.pdf)
