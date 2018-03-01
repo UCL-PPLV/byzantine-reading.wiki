@@ -52,6 +52,7 @@ Feel free to contribute with your own suggestions and/or volunteer with a talk!
 
 #### Distributed systems verification and engineering
 
+* [Paxos Consensus, Deconstructed and Abstracted (Extended Version)](https://arxiv.org/abs/1802.05969)
 * [Verdi: A Framework for Implementing and Formally Verifying Distributed Systems](http://verdi.uwplse.org/verdi.pdf)
 * [Chapar: Certified Causally Consistent Distributed Key-Value Stores](http://people.csail.mit.edu/lesani/companion/popl16/POPL16.pdf)
 * [An Empirical Study on the Correctness of Formally Verified Distributed Systems](https://homes.cs.washington.edu/~pfonseca/papers/eurosys2017-dsbugs.pdf)
