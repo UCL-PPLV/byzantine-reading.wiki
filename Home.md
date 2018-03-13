@@ -9,7 +9,7 @@ This collection of wiki pages and references is dedicated to the **Re**ading gro
 | Date | Time | Location | Presenter | Paper(s) | Misc | 
 |:----:|:----:|:--------:|:---------:|:-----:|:----:|
 | Thursday, 22 February | 11:30-13:00 | Gordon Square (23) 203 - Public Cluster | Thomas Sibut-Pinote | [Plasma](http://plasma.io/plasma.pdf) |
-| Thursday, 15 March | TBA | TBA | Maria A Schett | [Stellar, Section 6](https://www.stellar.org/papers/stellar-consensus-protocol.pdf) |
+| Thursday, 15 March | Rockefeller Building B14 | 10:30-12:00 | Maria A Schett | [Stellar, Section 6](https://www.stellar.org/papers/stellar-consensus-protocol.pdf) |
 
 #### Suggested papers
 
