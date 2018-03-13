@@ -10,7 +10,7 @@ For related topics, check out our friends [UCL Blockchain Reading Group](https:/
 
 | Date | Time | Location | Presenter | Paper(s) | Misc | 
 |:----:|:----:|:--------:|:---------:|:-----:|:----:|
-| Thursday, 15 March | 10:30-12:0 | Rockefeller Building B14 | Maria A Schett | [Stellar, Section 6](https://www.stellar.org/papers/stellar-consensus-protocol.pdf) |
+| 15/03/18 | 10:30-12:00 | Rockefeller Building B14 | Maria A Schett | [Stellar, Section 6](https://www.stellar.org/papers/stellar-consensus-protocol.pdf) |
 
 
 ### Past meetings 2017-2018 (reverse chronological order)
