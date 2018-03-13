@@ -22,7 +22,7 @@ Please, pick something from the list below or make your own suggestion.
 | 23/11/2017 | 10:00-11:00 | 5.25 MPEB | Ilya Sergey | [Paxos](http://www.cs.cornell.edu/courses/cs7412/2011sp/paxos.pdf) and [Viewstamped Replication](http://pmg.csail.mit.edu/papers/vr-revisited.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-11-23-PBFT-Sergey.pdf) |
 | 30/11/2017 | 10:00-11:00 | 5.25 MPEB | Ilya Sergey | [Practical Byzantine Fault Tolerance](http://pmg.csail.mit.edu/papers/osdi99.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-11-23-PBFT-Sergey.pdf) |
 | 7/12/2017 | 10:00-11:00 | 6.12A MPEB | Maria A Schett | [Impossibility of Distributed Consensus with One Faulty Process](https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-12-07-FLP-Schett.pdf) |
-| 14/12/2017 | 10:00-11:30 | 66-72 Gower Street, 3rd floor Hub | George Pîrlea | [Mechanising Blockchain Consensus](http://pirlea.net/papers/toychain-cpp18.pdf) |  |
+| 14/12/2017 | 10:00-11:30 | 66-72 Gower Street, 3rd floor Hub | George Pîrlea | [Mechanising Blockchain Consensus](http://pirlea.net/papers/toychain-cpp18.pdf) | [Slides](http://pirlea.net/talks/mbc.pdf)  |
 
 ## Slides from the Meetings
 
