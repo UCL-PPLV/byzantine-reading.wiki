@@ -1,6 +1,6 @@
 Welcome to the **ByzaRe** club!
 
-This collection of wiki pages and references is dedicated to the **Re**ading group meetings on the subject of **Byza**ntine distributed protocols, conducted by the members of UCL CS department.
+This collection of wiki pages and references is dedicated to the **Re**ading group meetings on the subject of **Byza**ntine distributed protocols (covering their implementation, composition, reasoning, and verification), conducted by the members of UCL CS department.
 
 For related topics, check out our friends [UCL Blockchain Reading Group](https://github.com/UCL-InfoSec/blockchain-reading/wiki).
 
