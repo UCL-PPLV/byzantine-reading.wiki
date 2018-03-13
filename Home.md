@@ -11,10 +11,6 @@ This collection of wiki pages and references is dedicated to the **Re**ading gro
 | Thursday, 22 February | 11:30-13:00 | Gordon Square (23) 203 - Public Cluster | Thomas Sibut-Pinote | [Plasma](http://plasma.io/plasma.pdf) |
 | Thursday, 15 March | Rockefeller Building B14 | 10:30-12:00 | Maria A Schett | [Stellar, Section 6](https://www.stellar.org/papers/stellar-consensus-protocol.pdf) |
 
-#### Suggested papers
-
-Please, pick something from the list below or make your own suggestion.
-
 ### Winter 2017-2018
 
 | Date | Time | Location | Presenter | Paper(s) | Misc | 
@@ -32,8 +28,6 @@ Please, pick something from the list below or make your own suggestion.
 ## More Papers to Read
 
 Feel free to contribute with your own suggestions and/or volunteer with a talk!
-
-### Winter 2017-2018
 
 #### Byzantine systems
 
