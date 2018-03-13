@@ -47,6 +47,10 @@ Feel free to contribute with your own suggestions and/or volunteer with a talk!
 * [Chainspace: A Sharded Smart Contracts Platform](http://www0.cs.ucl.ac.uk/staff/M.AlBassam/publications/ChainspaceDL.pdf)
 * [A Secure Sharding Protocol For Open Blockchains](https://www.comp.nus.edu.sg/~loiluu/papers/elastico.pdf)
 
+#### Reasoning about consistency
+
+* [Formalizing and Implementing Distributed Ledger Objects](https://arxiv.org/abs/1802.07817)
+
 #### Distributed systems verification and engineering
 
 * [Verdi: A Framework for Implementing and Formally Verifying Distributed Systems](http://verdi.uwplse.org/verdi.pdf)
