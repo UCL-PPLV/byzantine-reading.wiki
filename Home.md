@@ -6,26 +6,22 @@ For related topics, check out our friends [UCL Blockchain Reading Group](https:/
 
 ## Meetings and Topics
 
-### Spring 2018
+### Spring 2018 - Upcoming Meetings
 
 | Date | Time | Location | Presenter | Paper(s) | Misc | 
 |:----:|:----:|:--------:|:---------:|:-----:|:----:|
-| Thursday, 22 February | 11:30-13:00 | Gordon Square (23) 203 - Public Cluster | Thomas Sibut-Pinote | [Plasma](http://plasma.io/plasma.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2018-02-22-Pasma-Sibut-Pinote.pdf) |
 | Thursday, 15 March | 10:30-12:0 | Rockefeller Building B14 | Maria A Schett | [Stellar, Section 6](https://www.stellar.org/papers/stellar-consensus-protocol.pdf) |
 
-### Winter 2017-2018
+
+### Past meetings 2017-2018 (reverse chronological order)
 
 | Date | Time | Location | Presenter | Paper(s) | Misc | 
 |:----:|:----:|:--------:|:---------:|:-----:|:----:|
-| 23/11/2017 | 10:00-11:00 | 5.25 MPEB | Ilya Sergey | [Paxos](http://www.cs.cornell.edu/courses/cs7412/2011sp/paxos.pdf) and [Viewstamped Replication](http://pmg.csail.mit.edu/papers/vr-revisited.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-11-23-PBFT-Sergey.pdf) |
-| 30/11/2017 | 10:00-11:00 | 5.25 MPEB | Ilya Sergey | [Practical Byzantine Fault Tolerance](http://pmg.csail.mit.edu/papers/osdi99.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-11-23-PBFT-Sergey.pdf) |
-| 7/12/2017 | 10:00-11:00 | 6.12A MPEB | Maria A Schett | [Impossibility of Distributed Consensus with One Faulty Process](https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-12-07-FLP-Schett.pdf) |
+| 22/02/18 | 11:30-13:00 | Gordon Square (23) 203 - Public Cluster | Thomas Sibut-Pinote | [Plasma](http://plasma.io/plasma.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2018-02-22-Pasma-Sibut-Pinote.pdf) |
 | 14/12/2017 | 10:00-11:30 | 66-72 Gower Street, 3rd floor Hub | George Pîrlea | [Mechanising Blockchain Consensus](http://pirlea.net/papers/toychain-cpp18.pdf) | [Slides](http://pirlea.net/talks/mbc.pdf)  |
-
-## Slides from the Meetings
-
-* [Paxos, Viewstamped Replication, and PBFT](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-11-23-PBFT-Sergey.pdf)  (Ilya)
-* [FLP](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-12-07-FLP-Schett.pdf) (Maria)
+| 7/12/2017 | 10:00-11:00 | 6.12A MPEB | Maria A Schett | [Impossibility of Distributed Consensus with One Faulty Process](https://groups.csail.mit.edu/tds/papers/Lynch/jacm85.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-12-07-FLP-Schett.pdf) |
+| 30/11/2017 | 10:00-11:00 | 5.25 MPEB | Ilya Sergey | [Practical Byzantine Fault Tolerance](http://pmg.csail.mit.edu/papers/osdi99.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-11-23-PBFT-Sergey.pdf) |
+| 23/11/2017 | 10:00-11:00 | 5.25 MPEB | Ilya Sergey | [Paxos](http://www.cs.cornell.edu/courses/cs7412/2011sp/paxos.pdf) and [Viewstamped Replication](http://pmg.csail.mit.edu/papers/vr-revisited.pdf) | [Slides](https://github.com/UCL-PPLV/byzantine-reading/blob/master/2017-11-23-PBFT-Sergey.pdf) |
 
 ## More Papers to Read
 
